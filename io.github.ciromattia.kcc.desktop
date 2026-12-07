@@ -1,8 +1,10 @@
 [Desktop Entry]
-Name=Kindle Comic Converter
-Comment=Allows you to transform your PNG, JPG, GIF, CBZ, CBR and CB7 files into EPUB or MOBI format e-books
+Name=KCC
+GenericName=Kindle Comic Converter
+Comment=Optimize comics/manga for eink
 Exec=kcc %U
 Type=Application
 Icon=io.github.ciromattia.kcc
 Categories=Utility;Graphics
+Keywords=KCC;Kindle;Comic;Converter;
 X-Flatpak=io.github.ciromattia.kcc
