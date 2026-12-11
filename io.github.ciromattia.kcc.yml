@@ -29,8 +29,7 @@ modules:
   - name: KindleComicConverter
     buildsystem: simple
     build-commands:
-      - pip3 install --verbose --exists-action=i --no-index --prefix=${FLATPAK_DEST}
-        . --no-build-isolation
+      - pip3 install --verbose --exists-action=i --no-index --prefix=${FLATPAK_DEST} . --no-build-isolation
       - install -Dm755 kindlegen -t $FLATPAK_DEST/bin
       - install -Dm755 ${FLATPAK_ID}.desktop -t $FLATPAK_DEST/share/applications
       - install -Dm644 ${FLATPAK_ID}.metainfo.xml -t $FLATPAK_DEST/share/metainfo
